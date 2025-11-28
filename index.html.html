@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumpleaños Meri</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background-image: url('https://www.publicdomainpictures.net/pictures/470000/velka/herzen-herz-muster-hintergrund-1660846240Xlf.jpg');
+            background-repeat: repeat;
+            background-size: 50% 50%;   /* cuadrícula 4x4 (16 repeticiones) */
+            background-position: 19px 45px; /* mueve el fondo un poco para que quede parejo */
+            font-family: Arial, sans-serif;
+            color: #fff;
+        }
+
+        p {
+            color: rgb(1, 1, 82);
+            font-size: 35px;
+            line-height: 1.6;
+        }
+
+        .handwritten {
+            font-family: 'Brush Script MT', cursive;
+            font-size: 28px;
+            margin: 20px;
+            color: #001626;
+        }
+
+        video {
+            width: 800px;
+            height: 600px;
+            border: 5px solid #ff4081;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 64, 129, 0.7);
+        }
+
+        #soundBtn {
+            display: none;
+            margin-top: 20px;
+            padding: 15px 30px;
+            font-size: 18px;
+            background-color: #ff4081;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        img {
+            max-width: 80%;
+            margin: 20px auto;
+            display: block;
+        }
+
+        .button {
+            padding: 30px 50px;
+            font-size: 18px;
+            background-color: #ff4081;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        h1 {
+            animation: pulse 2s infinite;
+            color: #fff;
+            font-size: 40px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); color: #fff; }
+            50% { transform: scale(1.2); color: #ff4081; }
+            100% { transform: scale(1); color: #fff; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Feliz Cumpleaños Meri 🎉</h1>
+
+    <!-- Video incrustado desde Dropbox con autoplay -->
+    <video id="videoMeri" autoplay loop playsinline>
+        <source src="https://www.dropbox.com/scl/fi/097422gz6qbsrjxo7dmaf/ameee.webm?rlkey=z2cxxm48q0d5l5p8xm6ou7226&st=qf2ncdj8&raw=1" type="video/webm">
+        Tu navegador no soporta video HTML5.
+    </video>
+
+    <!-- Botón para activar sonido si el navegador bloquea autoplay -->
+    <button id="soundBtn">🔊 puchale play</button>
+
+    <script>
+        const video = document.getElementById('videoMeri');
+        const soundBtn = document.getElementById('soundBtn');
+
+        window.addEventListener('load', () => {
+            video.muted = false; // queremos sonido
+            video.play().catch(() => {
+                // Si el navegador bloquea autoplay con sonido, mostrar botón
+                soundBtn.style.display = 'inline-block';
+            });
+        });
+
+        soundBtn.addEventListener('click', () => {
+            video.muted = false;
+            video.play();
+            soundBtn.style.display = 'none'; // ocultar botón
+        });
+    </script>
+
+    <p class="handwritten">JAJAJAJJA como empezar pues yo creo con el principio no pues nada la vida es asi es rara pero meh despues ya no te quejas tanto la neta pues nada te queria desear un feliz cumpleaños pero ya paso y esto de programar esta grosero algo medio me defiendo pero llegando tarde nuevo lo que lees este texto te puse una cancion muy bonita para mi la neta y espero que no sea incomodo la neta JAJAJJAJAJAJ pero nada x somos chavos vv
+    </p>
+     <br><br><br>
+    <img src="imagen1.jpg" alt="Imagen 1" width="562" height="1000">
+    <p>ves esta hija de su puta madre hermosota pinche lindota huele a mazapan con vainilla con platano JAJAJAJJAJAJA se llama johana merilid palomino ibarra hoy cumple sus 19 años mal vividos la neta pero no vine a tirar hate alv vine a felicitarte por su dia q ya paso JAJJJAJA pero x ya sabes q siempre llego tarde JAAJAJAJ lol pero x espero que tu fisesta estuviera chiclebomba espero que cumplas muchos años mas y que te gradues mocasa vine muchos cambios de la vida lo siento por ya no estar ahi eso creo q ya no me corresponde pero de lejitos te apoyo mucho sabes que este año sea un año bueno para vos y tu familia un abrazote 
+    </p>
+     <br><br><br>
+    <img src="imagen2.jpg" alt="Imagen 2" width="560" height="747">
+    <p>JAJAJAJ eliji esta foto porque es lo mas cercano de la mis meri JAJAJJAJA siguele hechando ganas aunque por lo que me cuentas te esta llevando la chingada en la uni la neta JAJAJJA va valer la pena creerme no te rindas y ya casi falta poco como 2 años pero se pasa volando el pinche tiempo la neta asi q nah todos los mejores animos y buenas vibras johana vamos vos podes como diria mi novio never give up meri</p>
+
+    <img src="imagen3.jpg" alt="Imagen 3" width="560" height="747">
+    <p>y nada me despido con esta foto un recuerdito q lo tengo aqui en el corazoncito mi chaparra gracias por los recuerdos q me dejaste a este muchacho la neta se aprecian mucho no se como pagarles todo lo que hicieron por mi la neta sigues aqui en mi corazon meri como vergas te saco no se pero ya entendi q todo lo q haga no te sacare jamas y pues tengo q vivir asi la neta JAJAJAJJA me arrepiento de muchas cosas mi chaparra pero eso ya paso y pues no tiene chiste la neta solo q perdon por todo lo que te hize no fui un buen novio la neta me falto hacer muchas cosas y pues la neta como te digo no consigo remplazarte y me da hueva conocer chicas la neta pero x te quiero mucho muchacha sigues aca pegando duro la neta AJJAJAJAJA pero ya lidio con eso asi q pues estamos mejorando mi chaparra espero que seas feliz con tu nueva etapa de la vida pero si quieres regresar aqui estoy todavia esperandote aunque no creo q pase ya eres feliz por lo que veo asi nada mi chaparra ahora si q chaparra se feliz x mi te amo besos a mi chapa te extraño muchote y con todo su amor cariño tiempo edy edys roberto eduardo </p>
+
+    <a href="https://music.youtube.com/playlist?list=PLTWl6ONvqwZQ5l5-M89X2pV6tFz5scS8-&si=QwFmfIPQWs5xEU4M" target="_blank">porque me lo pediste vv</a>
+
+    <br><br>
+    <button class="button" onclick="alert('Te amo mucho meri eres el amor de mi vida no lo olvides vale sigues aca queriendome en mis sueños por lo menos podre estar contigo en mis sueños mi amor te amo cuidate y gracias')">Click</button>
+</body>
+</html>
